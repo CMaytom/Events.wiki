@@ -4,7 +4,7 @@ The plan is to create a single solution for organizations to create, edit, and m
 
 ## Tech Stack
 *  npm for package management
-*  ___ for unit testing
+*  Jest for unit testing
 *  React.js for Front-End
 *  Firebase SQL Server to store Data
 *  Google Sign In
